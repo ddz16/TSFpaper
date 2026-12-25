@@ -77,6 +77,7 @@ Date|Method|Conference|Paper Title and Paper Interpretation (In Chinese)|Code
 25-03-13|[DL](https://arxiv.org/abs/2503.10198) |Arxiv 2025| Deep Learning for Time Series Forecasting: A Survey | None
 25-04-05|[FoundationModels](https://arxiv.org/abs/2504.04011) |Arxiv 2025| Foundation Models for Time Series: A Survey | None
 25-04-10|[Survey](https://www.techrxiv.org/users/909144/articles/1283131-a-comprehensive-survey-of-time-series-forecasting-concepts-challenges-and-future-directions) |Arxiv 2025| A Comprehensive Survey of Time Series Forecasting: Concepts, Challenges, and Future Directions | [PaperList](https://github.com/USTCAGI/Awesome-Papers-Time-Series-Forecasting)
+26-09-05|[Memory](https://arxiv.org/abs/2609.06006) |Arxiv 2026| Memory in Deep Time-Series Models | [PaperList](https://github.com/DA2I2-SLM/Time-series-memory)
 
 
 </details>
